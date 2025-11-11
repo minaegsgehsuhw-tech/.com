@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>أفضل أدوات الذكاء الاصطناعي 2025</title>
+<meta name="description" content="دليل شامل لأفضل 30 أداة ذكاء اصطناعي في 2025 مع تصنيفات ومراجعات" />
+<style>
+  :root {
+    --primary: #4a6cf7;
+    --secondary: #a777e3;
+    --light: #f0f2ff;
+    --dark: #222;
+    --gray: #6c757d;
+  }
+  
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #6e8efb, #a777e3);
+    margin: 0; 
+    padding: 20px;
+    color: var(--dark);
+    line-height: 1.6;
+  }
+  
+  h1 {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 30px;
+    text-shadow: 0 0 10px rgba(0,0,0,0.3);
+    font-size: 2.2rem;
+  }
+  
+  .description {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 30px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 1.1rem;
+  }
+  
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    padding: 25px 30px;
+    overflow: hidden;
+  }
+  
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+    justify-content: center;
+  }
+  
+  .filter-btn {
+    background: var(--light);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+  }
+  
+  .filter-btn:hover {
+    background: #dde2ff;
+  }
+  
+  .filter-btn.active {
+    background: var(--primary);
+    color: white;
+  }
+  
+  .search-box {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto 25px;
+    position: relative;
+  }
+  
+  .search-box input {
+    width: 100%;
+    padding: 12px 45px 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+  }
+  
+  .search-box input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 2px rgba(74, 108, 247, 0.2);
+  }
+  
+  .search-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--gray);
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+  }
+  
+  th, td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    text-align: right;
+    word-wrap: break-word;
+    vertical-align: middle;
+  }
+  
+  th {
+    background: var(--primary);
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    position: sticky;
+    top: 0;
+  }
+  
+  tbody tr {
+    transition: all 0.3s ease;
+  }
+  
+  tbody tr:hover {
+    background: var(--light);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  }
+  
+  .tool-category {
+    display: inline-block;
+    background: rgba(74, 108, 247, 0.1);
+    color: var(--primary);
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    margin-top: 5px;
+  }
+  
+  .logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+  }
+  
+  .tool-logo {
+    max-width: 120px;
+    max-height: 40px;
+    object-fit: contain;
+    transition: all 0.3s ease;
+    border-radius: 6px;
+    padding: 5px;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  
+  .tool-logo:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  }
+  
+  .tool-features {
+    font-size: 0.85rem;
+    color: var(--gray);
+    margin-top: 5px;
+  }
+  
+  .no-results {
+    text-align: center;
+    padding: 40px;
+    color: var(--gray);
+    display: none;
+  }
+  
+  @media (max-width: 768px) {
+    th, td {
+      font-size: 0.9rem;
+      padding: 12px 8px;
+    }
+    
+    .container {
+      padding: 15px;
+    }
+    
+    h1 {
+      font-size: 1.8rem;
+    }
+    
+    .filters {
+      gap: 8px;
+    }
+    
+    .filter-btn {
+      padding: 6px 12px;
+      font-size: 0.85rem;
+    }
+    
+    .tool-logo {
+      max-width: 100px;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    table, thead, tbody, th, td, tr {
+      display: block;
+    }
+    
+    thead tr {
+      position: absolute;
+      top: -9999px;
+      left: -9999px;
+    }
+    
+    tr {
+      margin-bottom: 15px;
+      border: 1px solid #eee;
+      border-radius: 8px;
+      padding: 10px;
+    }
+    
+    td {
+      border: none;
+      position: relative;
+      padding-right: 50%;
+      padding-left: 15px;
+    }
+    
+    td:before {
+      content: attr(data-label);
+      position: absolute;
+      right: 15px;
+      font-weight: bold;
+    }
+    
+    .logo-container {
+      justify-content: flex-start;
+      height: auto;
+      margin-top: 10px;
+    }
+  }
+</style>
+</head>
+<body>
+  <h1>أفضل 30 أداة ذكاء اصطناعي في 2025</h1>
+  <p class="description">دليل شامل لأفضل أدوات الذكاء الاصطناعي مع التصنيفات والاستخدامات والروابط المباشرة</p>
+  
+  <div class="container">
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="ابحث عن أداة..." aria-label="بحث عن أدوات الذكاء الاصطناعي">
+      <span class="search-icon">🔍</span>
+    </div>
+    
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">الكل</button>
+      <button class="filter-btn" data-filter="نص">النصوص والمحادثات</button>
+      <button class="filter-btn" data-filter="صورة">الصور والفن</button>
+      <button class="filter-btn" data-filter="فيديو">الفيديو والصوت</button>
+      <button class="filter-btn" data-filter="برمجة">البرمجة والتطوير</button>
+      <button class="filter-btn" data-filter="أعمال">الأعمال والإنتاجية</button>
+    </div>
+    
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 8%">رقم</th>
+          <th style="width: 20%">اسم الأداة</th>
+          <th style="width: 42%">الاستخدام الرئيسي</th>
+          <th style="width: 30%">الموقع الرسمي</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-category="نص">
+          <td data-label="رقم">1</td>
+          <td data-label="اسم الأداة">ChatGPT <span class="tool-category">نص</span></td>
+          <td data-label="الاستخدام الرئيسي">محادثة ذكية، مساعد شخصي، تعليم، برمجة
+            <div class="tool-features">نموذج لغوي متقدم، دعم متعدد اللغات، تكامل مع التطبيقات</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://chat.openai.com" target="_blank" rel="noopener">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" alt="ChatGPT" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="نص">
+          <td data-label="رقم">2</td>
+          <td data-label="اسم الأداة">Claude <span class="tool-category">نص</span></td>
+          <td data-label="الاستخدام الرئيسي">دردشة ذكاء اصطناعي للأعمال، تحليل نصوص
+            <div class="tool-features">تركيز على الأمان، معالجة نصوص طويلة، تحليل متقدم</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://claude.ai" target="_blank" rel="noopener">
+                <img src="https://cdn.prod.website-files.com/62dc127c21199e79b6b22b4b/62e3e5b2db9d0a3e83f8a5c7_Claude%20logo.png" alt="Claude" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="نص">
+          <td data-label="رقم">3</td>
+          <td data-label="اسم الأداة">Gemini <span class="tool-category">نص</span></td>
+          <td data-label="الاستخدام الرئيسي">ذكاء اصطناعي متكامل من جوجل، نصوص وصور
+            <div class="tool-features">تكامل مع خدمات جوجل، فهم سياقي، إمكانيات متعددة الوسائط</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://gemini.google.com" target="_blank" rel="noopener">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQz1Y8v9FgK_3Wl9mFh0L9q9z5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q5Q/s1600/Gemini_AI_Logo.png" alt="Gemini" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="أعمال">
+          <td data-label="رقم">4</td>
+          <td data-label="اسم الأداة">Watsonx <span class="tool-category">أعمال</span></td>
+          <td data-label="الاستخدام الرئيسي">ذكاء اصطناعي للشركات وتحليل البيانات
+            <div class="tool-features">تحليلات الأعمال، نماذج مخصصة، حلول مؤسسية</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://www.ibm.com/watsonx" target="_blank" rel="noopener">
+                <img src="https://www.ibm.com/content/dam/connectedassets-adobe-cms/worldwide-content/creative-assets/s-migr/ul/g/66/85/IBM_logo_125x46.svg" alt="Watsonx" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="نص">
+          <td data-label="رقم">5</td>
+          <td data-label="اسم الأداة">Cohere Command <span class="tool-category">نص</span></td>
+          <td data-label="الاستخدام الرئيسي">موديلات لغة مخصصة، تعليم الآلة
+            <div class="tool-features">نماذج قابلة للتخصيص، واجهات برمجة تطبيقات، تطبيقات الأعمال</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://cohere.com" target="_blank" rel="noopener">
+                <img src="https://cohere.com/images/logo-full.svg" alt="Cohere" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="نص">
+          <td data-label="رقم">6</td>
+          <td data-label="اسم الأداة">Mistral Mixtral <span class="tool-category">نص</span></td>
+          <td data-label="الاستخدام الرئيسي">موديل مفتوح مفتوح المصدر، أداء قوي
+            <div class="tool-features">مفتوح المصدر، أداء تنافسي، تكامل سهل</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://mistral.ai" target="_blank" rel="noopener">
+                <img src="https://mistral.ai/images/logo_hubc88c5ceae0c35e16f4e3d7040a0c9e2_2586_0x0_resize_box_3.png" alt="Mistral" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="نص">
+          <td data-label="رقم">7</td>
+          <td data-label="اسم الأداة">Perplexity AI <span class="tool-category">نص</span></td>
+          <td data-label="الاستخدام الرئيسي">محرك بحث ذكي ومختصرات
+            <div class="tool-features">إجابات مدعومة بالمصادر، بحث محادثة، تلخيص المعلومات</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://www.perplexity.ai" target="_blank" rel="noopener">
+                <img src="https://www.perplexity.ai/images/logo.png" alt="Perplexity AI" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="نص">
+          <td data-label="رقم">8</td>
+          <td data-label="اسم الأداة">DeepSeek <span class="tool-category">نص</span></td>
+          <td data-label="الاستخدام الرئيسي">بحث متقدم قائم على الذكاء الاصطناعي
+            <div class="tool-features">فهم عميق، إجابات مفصلة، تحليل متقدم</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://deepseek.ai" target="_blank" rel="noopener">
+                <img src="https://deepseek.com/images/deepseek-logo.svg" alt="DeepSeek" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="أعمال">
+          <td data-label="رقم">9</td>
+          <td data-label="اسم الأداة">Notion AI <span class="tool-category">أعمال</span></td>
+          <td data-label="الاستخدام الرئيسي">تنظيم ملاحظات، مساعد كتابة
+            <div class="tool-features">تكامل مع Notion، كتابة وتحسين النصوص، تنظيم المهام</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://www.notion.so/ai" target="_blank" rel="noopener">
+                <img src="https://www.notion.so/cdn-cgi/image/format=auto,width=256,quality=100/front-static/shared/icons/notion-app-icon-3d.png" alt="Notion AI" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="نص">
+          <td data-label="رقم">10</td>
+          <td data-label="اسم الأداة">GrammarlyGO <span class="tool-category">نص</span></td>
+          <td data-label="الاستخدام الرئيسي">تحسين النصوص، تصحيح القواعد
+            <div class="tool-features">تدقيق نحوي وإملائي، تحسين الأسلوب، اقتراحات كتابية</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://www.grammarly.com" target="_blank" rel="noopener">
+                <img src="https://static.grammarly.com/assets/files/6b10edca6aa82c2c2a70bfed8e6a5e44/grammarly_logo.svg" alt="Grammarly" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="نص">
+          <td data-label="رقم">11</td>
+          <td data-label="اسم الأداة">Jasper <span class="tool-category">نص</span></td>
+          <td data-label="الاستخدام الرئيسي">كتابة إعلانات، محتوى تسويقي
+            <div class="tool-features">قوالب تسويقية، كتابة إبداعية، تحسين محركات البحث</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://www.jasper.ai" target="_blank" rel="noopener">
+                <img src="https://images.ctfassets.net/ooa29xqb8tix/5Y17MdMSE1vESoRVSq8A5Z/5fdddcdc2e58a15b9e1c3a8f7b5d7a5f/Jasper_Logo_Mark_Color.png" alt="Jasper" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="صورة">
+          <td data-label="رقم">12</td>
+          <td data-label="اسم الأداة">Midjourney <span class="tool-category">صورة</span></td>
+          <td data-label="الاستخدام الرئيسي">توليد صور فنية من نصوص
+            <div class="tool-features">فن تفصيلي، أنماط فنية متنوعة، مجتمع نشط</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://www.midjourney.com" target="_blank" rel="noopener">
+                <img src="https://cdn.midjourney.com/2280b3d9-5d4c-4b4c-9b5a-8b5b5b5b5b5b/0_0.png" alt="Midjourney" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="صورة">
+          <td data-label="رقم">13</td>
+          <td data-label="اسم الأداة">DALL·E <span class="tool-category">صورة</span></td>
+          <td data-label="الاستخدام الرئيسي">توليد صور بالذكاء الاصطناعي
+            <div class="tool-features">صور واقعية، تعديل الصور، تكامل مع ChatGPT</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://openai.com/dall-e" target="_blank" rel="noopener">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/ChatGPT_logo.svg/240px-ChatGPT_logo.svg.png" alt="DALL·E" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="فيديو">
+          <td data-label="رقم">14</td>
+          <td data-label="اسم الأداة">Runway <span class="tool-category">فيديو</span></td>
+          <td data-label="الاستخدام الرئيسي">تحرير فيديوهات بالذكاء الاصطناعي
+            <div class="tool-features">تأثيرات متقدمة، إزالة الخلفية، توليد فيديو من نص</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://runwayml.com" target="_blank" rel="noopener">
+                <img src="https://runwayml.com/images/logo.png" alt="Runway" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="فيديو">
+          <td data-label="رقم">15</td>
+          <td data-label="اسم الأداة">Synthesia <span class="tool-category">فيديو</span></td>
+          <td data-label="الاستخدام الرئيسي">إنشاء فيديوهات بشرية افتراضية
+            <div class="tool-features">أفاتار بشري، دعم متعدد اللغات، فيديوهات تدريبية</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://www.synthesia.io" target="_blank" rel="noopener">
+                <img src="https://www.synthesia.io/images/logo.svg" alt="Synthesia" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="فيديو">
+          <td data-label="رقم">16</td>
+          <td data-label="اسم الأداة">Lumen5 <span class="tool-category">فيديو</span></td>
+          <td data-label="الاستخدام الرئيسي">إنشاء فيديوهات تسويقية تلقائياً
+            <div class="tool-features">تحويل المدونات إلى فيديو، مكتبة وسائط، تلقائية</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://lumen5.com" target="_blank" rel="noopener">
+                <img src="https://lumen5.com/images/logo.png" alt="Lumen5" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="نص">
+          <td data-label="رقم">17</td>
+          <td data-label="اسم الأداة">Copy.ai <span class="tool-category">نص</span></td>
+          <td data-label="الاستخدام الرئيسي">كتابة نصوص تسويقية وكتابة إبداعية
+            <div class="tool-features">قوالب متنوعة، كتابة إعلانات، محتوى لوسائل التواصل</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://www.copy.ai" target="_blank" rel="noopener">
+                <img src="https://www.copy.ai/images/logo.svg" alt="Copy.ai" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="نص">
+          <td data-label="رقم">18</td>
+          <td data-label="اسم الأداة">ChatSonic <span class="tool-category">نص</span></td>
+          <td data-label="الاستخدام الرئيسي">بديل لـ ChatGPT مع دعم بحث حي
+            <div class="tool-features">بحث حي، إنشاء صور، تكامل مع وسائل التواصل</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://writesonic.com/chatsonic" target="_blank" rel="noopener">
+                <img src="https://writesonic.com/images/logo.svg" alt="ChatSonic" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="برمجة">
+          <td data-label="رقم">19</td>
+          <td data-label="اسم الأداة">Replit Ghostwriter <span class="tool-category">برمجة</span></td>
+          <td data-label="الاستخدام الرئيسي">مساعد برمجي ذكي للكود
+            <div class="tool-features">اكتب وأكمل الكود، تصحيح الأخطاء، شرح الكود</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://replit.com" target="_blank" rel="noopener">
+                <img src="https://replit.com/public/images/logo.png" alt="Replit" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="برمجة">
+          <td data-label="رقم">20</td>
+          <td data-label="اسم الأداة">Hugging Face <span class="tool-category">برمجة</span></td>
+          <td data-label="الاستخدام الرئيسي">منصة مفتوحة للنماذج اللغوية والذكاء الاصطناعي
+            <div class="tool-features">مجتمع مفتوح المصدر، آلاف النماذج، أدوات تطوير</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://huggingface.co" target="_blank" rel="noopener">
+                <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Hugging Face" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="نص">
+          <td data-label="رقم">21</td>
+          <td data-label="اسم الأداة">Talk to Transformer <span class="tool-category">نص</span></td>
+          <td data-label="الاستخدام الرئيسي">تجربة ذكاء اصطناعي تفاعلي
+            <div class="tool-features">تجربة تفاعلية، استكشاف النماذج اللغوية، تعليمي</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://app.inferkit.com" target="_blank" rel="noopener">
+                <img src="https://app.inferkit.com/images/logo.png" alt="InferKit" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="برمجة">
+          <td data-label="رقم">22</td>
+          <td data-label="اسم الأداة">Copilot (GitHub) <span class="tool-category">برمجة</span></td>
+          <td data-label="الاستخدام الرئيسي">مساعد برمجي بالذكاء الاصطناعي
+            <div class="tool-features">اكتب وأكمل الكود، دعم متعدد اللغات، تكامل مع IDE</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://github.com/features/copilot" target="_blank" rel="noopener">
+                <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub Copilot" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="أعمال">
+          <td data-label="رقم">23</td>
+          <td data-label="اسم الأداة">Fireflies.ai <span class="tool-category">أعمال</span></td>
+          <td data-label="الاستخدام الرئيسي">تسجيل وتلخيص اجتماعات صوتية
+            <div class="tool-features">نسخ تلقائي، تحليل المحادثات، تكامل مع أدوات العمل</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://fireflies.ai" target="_blank" rel="noopener">
+                <img src="https://fireflies.ai/images/logo.svg" alt="Fireflies.ai" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="أعمال">
+          <td data-label="رقم">24</td>
+          <td data-label="اسم الأداة">Otter.ai <span class="tool-category">أعمال</span></td>
+          <td data-label="الاستخدام الرئيسي">تفريغ نصوص من محادثات واجتماعات
+            <div class="tool-features">نسخ دقيق، تنظيم الملاحظات، مشاركة الفريق</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://otter.ai" target="_blank" rel="noopener">
+                <img src="https://otter.ai/images/logo.svg" alt="Otter.ai" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="فيديو">
+          <td data-label="رقم">25</td>
+          <td data-label="اسم الأداة">Descript <span class="tool-category">فيديو</span></td>
+          <td data-label="الاستخدام الرئيسي">تحرير صوت وفيديو مع نصوص تلقائية
+            <div class="tool-features">تحرير عبر النص، إزالة العثرات، صوت بشري اصطناعي</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://www.descript.com" target="_blank" rel="noopener">
+                <img src="https://www.descript.com/images/logo.svg" alt="Descript" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="فيديو">
+          <td data-label="رقم">26</td>
+          <td data-label="اسم الأداة">Murf.ai <span class="tool-category">فيديو</span></td>
+          <td data-label="الاستخدام الرئيسي">تحويل النصوص إلى صوت طبيعي
+            <div class="tool-features">أصوات طبيعية، تعديل المشاعر، متعدد اللغات</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://murf.ai" target="_blank" rel="noopener">
+                <img src="https://murf.ai/images/logo.svg" alt="Murf.ai" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="فيديو">
+          <td data-label="رقم">27</td>
+          <td data-label="اسم الأداة">Pictory <span class="tool-category">فيديو</span></td>
+          <td data-label="الاستخدام الرئيسي">توليد فيديوهات من نصوص تلقائياً
+            <div class="tool-features">تحويل النص إلى فيديو، مكتبة وسائط، سرد القصص المرئية</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://pictory.ai" target="_blank" rel="noopener">
+                <img src="https://pictory.ai/images/logo.png" alt="Pictory" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="نص">
+          <td data-label="رقم">28</td>
+          <td data-label="اسم الأداة">Quillbot <span class="tool-category">نص</span></td>
+          <td data-label="الاستخدام الرئيسي">إعادة صياغة نصوص وتحسينها
+            <div class="tool-features">إعادة الصياغة، التدقيق النحوي، تلخيص النصوص</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://quillbot.com" target="_blank" rel="noopener">
+                <img src="https://quillbot.com/images/logo.svg" alt="Quillbot" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="أعمال">
+          <td data-label="رقم">29</td>
+          <td data-label="اسم الأداة">Scribe <span class="tool-category">أعمال</span></td>
+          <td data-label="الاستخدام الرئيسي">توثيق الإجراءات والشروحات بسرعة
+            <div class="tool-features">التوثيق التلقائي، أدلة الخطوات، مشاركة المعرفة</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://scribehow.com" target="_blank" rel="noopener">
+                <img src="https://scribehow.com/images/logo.svg" alt="Scribe" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+        <tr data-category="نص">
+          <td data-label="رقم">30</td>
+          <td data-label="اسم الأداة">AI Dungeon <span class="tool-category">نص</span></td>
+          <td data-label="الاستخدام الرئيسي">لعبة قصص تفاعلية تعتمد على الذكاء الاصطناعي
+            <div class="tool-features">قصص تفاعلية، عالم مفتوح، إبداع غير محدود</div>
+          </td>
+          <td data-label="الموقع الرسمي">
+            <div class="logo-container">
+              <a href="https://play.aidungeon.io" target="_blank" rel="noopener">
+                <img src="https://play.aidungeon.io/images/logo.png" alt="AI Dungeon" class="tool-logo">
+              </a>
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    
+    <div class="no-results" id="noResults">
+      <p>لم نعثر على أي أداة تطابق بحثك. حاول استخدام كلمات أخرى أو تصفية مختلف.</p>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const searchInput = document.getElementById('searchInput');
+      const tableRows = document.querySelectorAll('tbody tr');
+      const noResults = document.getElementById('noResults');
+      
+      // وظيفة التصفية
+      function filterTools() {
+        const activeFilter = document.querySelector('.filter-btn.active').dataset.filter;
+        const searchTerm = searchInput.value.toLowerCase();
+        let visibleCount = 0;
+        
+        tableRows.forEach(row => {
+          const toolName = row.querySelector('td:nth-child(2)').textContent.toLowerCase();
+          const toolUse = row.querySelector('td:nth-child(3)').textContent.toLowerCase();
+          const toolCategory = row.dataset.category;
+          
+          const matchesFilter = activeFilter === 'all' || toolCategory === activeFilter;
+          const matchesSearch = toolName.includes(searchTerm) || toolUse.includes(searchTerm);
+          
+          if (matchesFilter && matchesSearch) {
+            row.style.display = '';
+            visibleCount++;
+          } else {
+            row.style.display = 'none';
+          }
+        });
+        
+        // عرض رسالة عدم وجود نتائج
+        if (visibleCount === 0) {
+          noResults.style.display = 'block';
+        } else {
+          noResults.style.display = 'none';
+        }
+      }
+      
+      // إضافة مستمعي الأحداث لأزرار التصفية
+      filterButtons.forEach(button => {
+        button.addEventListener('click', function() {
+          filterButtons.forEach(btn => btn.classList.remove('active'));
+          this.classList.add('active');
+          filterTools();
+        });
+      });
+      
+      // إضافة مستمع حدث لحقل البحث
+      searchInput.addEventListener('input', filterTools);
+      
+      // التهيئة الأولية
+      filterTools();
+    });
+  </script>
+</body>
+</html>
